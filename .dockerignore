@@ -1,0 +1,13 @@
+.git
+**/node_modules
+**/.next
+**/artifacts
+**/cache
+**/typechain-types
+**/deployments
+**/.env*
+!**/.env.example
+**/*.pem
+**/*.tsbuildinfo
+output
+tmp
