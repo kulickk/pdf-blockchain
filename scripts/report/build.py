@@ -177,7 +177,7 @@ def build(args):
         para("Черновик. Результаты испытаний и материалы для сдачи дополняются.", "status")
     story.append(Spacer(1, 24 * mm))
     para("<b>Работу выполнил</b><br/>" + escape(author) + "<br/>Группа " + escape(group), "flush")
-    para("<b>Руководитель</b> — Саиф М. А.", "flush")
+    para("<b>Преподаватель</b> — Саиф М. А.", "flush")
     story.append(Spacer(1, 38 * mm))
     para("Екатеринбург<br/>2026", "cover")
     new_page()
